@@ -1,0 +1,17 @@
+{
+  "name": "university-cyber-tests",
+  "version": "1.0.0",
+  "description": "Playwright tests for IT3040 Cybersecurity Project",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:incident": "npx playwright test tests/incident.spec.js",
+    "test:awareness": "npx playwright test tests/awareness.spec.js",
+    "test:risk": "npx playwright test tests/risk.spec.js",
+    "test:ethical": "npx playwright test tests/ethical.spec.js",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
